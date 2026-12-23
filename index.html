@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kada Digital | Run your shop from your phone</title>
+<meta name="description" content="Try it now: job board for workshops, booking for salons, credit book and stock for groceries.">
+<meta property="og:title" content="Run your shop from your phone"><meta property="og:description" content="Try the live demo. Pick your shop: workshop, salon or grocery."><meta property="og:type" content="website"><meta property="og:url" content="https://hari-arayakeel.github.io/kada-demo/"><meta property="og:image" content="https://hari-arayakeel.github.io/kada-demo/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#0f7a6d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1f1c);--ink:light-dark(#14231f,#eef7f5);--mut:light-dark(#53655f,#a5bab4);--line:light-dark(#d5dfdc,#2a4540);--card:light-dark(#ffffff,#132b27);--soft:light-dark(#e3f3f0,#1a3a35);--teal:#0f7a6d;--teal2:light-dark(#0f7a6d,#5fd0c0);--or:#ff8a1f;--red:light-dark(#c22d25,#ff9089);--redbg:light-dark(#fde5e2,#45201d);--gr:light-dark(#17713a,#7fdc9f);--grbg:light-dark(#def5e5,#163d26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Anek Malayalam",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.in{max-width:760px;margin:auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--teal);color:#fff;padding:18px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:34px;line-height:1.05;font-weight:800}
+.brand{font-size:19px;font-weight:800}#shop:not(:empty){display:block;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end;margin-top:14px}.hero p{font-size:16px;margin:8px 0 14px}.hero>div{align-self:center}.hero svg{display:block;width:100%}
+.ph{animation:up .7s cubic-bezier(.2,1.4,.4,1) both}@keyframes up{from{transform:translateY(70px);opacity:0}}
+@media(max-width:430px){h1{font-size:29px!important}}
+#lang{background:#fff;color:#0b4f47;border:0;border-radius:22px;padding:0 16px;font-weight:700;flex:none}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+nav button{border:0;border-radius:14px 14px 0 0;background:#0b5f55;color:#fff;font-weight:700;padding:10px 2px;font-size:clamp(14px,3.9vw,17px)}
+nav button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+</style>
+<header><div class="in"><div class="top"><div><b class="brand">Kada Digital</b><span id="shop"></span></div><button id="lang">English</button></div><div class="hero"><div><h1 data-t="big"></h1><p data-t="sub"></p></div><svg viewBox="0 0 320 190" aria-hidden="true"><ellipse cx="160" cy="180" rx="150" ry="9" fill="#0a5148"/><rect x="38" y="62" width="244" height="116" rx="8" fill="#fff3df"/><rect x="38" y="160" width="244" height="18" fill="#e9c999"/><rect x="58" y="92" width="112" height="64" rx="6" fill="#bfe6f2"/><path d="M66 148l40-50h16l-40 50z" fill="#e6f7fb"/><g><rect x="66" y="132" width="16" height="24" rx="3" fill="#d8433a"/><rect x="88" y="124" width="16" height="32" rx="3" fill="#3b6fe0"/><rect x="110" y="136" width="16" height="20" rx="3" fill="#ffc93c"/><rect x="132" y="128" width="16" height="28" rx="3" fill="#2fa35a"/></g><path d="M26 34h268l14 40H12z" fill="#ff8a1f"/><path d="M26 34h34l-10 40H12zM93 34h33l-4 40H86zM160 34h34l5 40h-39zM227 34h33l12 40h-36z" fill="#fff"/><g fill="#ff8a1f"><circle cx="68" cy="74" r="18"/><circle cx="142" cy="74" r="18"/><circle cx="216" cy="74" r="18"/><circle cx="290" cy="74" r="18"/></g><g fill="#fff"><circle cx="31" cy="74" r="19"/><circle cx="105" cy="74" r="18"/><circle cx="179" cy="74" r="18"/><circle cx="253" cy="74" r="18"/></g><g class="ph"><rect x="196" y="66" width="70" height="118" rx="11" fill="#14231f"/><rect x="201" y="74" width="60" height="102" rx="6" fill="#fff"/><rect x="207" y="81" width="48" height="12" rx="4" fill="#0f7a6d"/><rect x="207" y="99" width="48" height="16" rx="4" fill="#def5e5"/><rect x="207" y="120" width="48" height="16" rx="4" fill="#ffe2c2"/><circle cx="231" cy="156" r="13" fill="#2fa35a"/><path d="M225 156l5 5 8-10" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div><nav id="nav"></nav></div></header>
+<style>
+main{padding-block:20px 28px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.stats div{background:var(--soft);border-radius:14px;padding:12px}
+.stats b{display:block;font-size:30px;line-height:1.1;font-weight:800}.stats span{font-size:14px;color:var(--mut)}
+.bar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}.bar input{flex:1 1 170px}
+input,select{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:0 12px;font-size:16px}
+.go{background:var(--or);color:#221100;border:0;border-radius:12px;font-weight:700;padding:8px 18px}
+.alt{background:var(--soft);color:var(--ink);border:0;border-radius:12px;font-weight:600;padding:8px 14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:14px;padding:4px;margin-bottom:18px}
+.seg button{border:0;background:none;border-radius:11px;font-weight:700;padding:6px}.seg [aria-pressed=true]{background:var(--teal);color:#fff}
+.list{display:grid;gap:12px}
+.row{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:14px}
+.row.low{border-color:var(--red)}
+.hd{display:flex;justify-content:space-between;gap:10px;align-items:start}.hd h3{font-size:19px;line-height:1.2}.hd p{color:var(--mut);font-size:15px}
+.tag{border-radius:20px;padding:3px 11px;font-size:14px;font-weight:700;background:var(--soft);white-space:nowrap}
+.tag.g{background:var(--grbg);color:var(--gr)}.tag.r{background:var(--redbg);color:var(--red)}.tag.o{background:#ffe2c2;color:#6b3500}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px 0}.steps i{height:7px;border-radius:4px;background:var(--line)}.steps i.on{background:var(--or)}
+.act{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.amt{font-size:22px;font-weight:800;white-space:nowrap}
+h2{font-size:21px;line-height:1.2;margin:4px 0 12px}
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.ppl button{border:2px solid var(--line);background:var(--card);border-radius:18px;padding:12px 4px;font-weight:700}
+.ppl [aria-pressed=true]{border-color:var(--teal2);background:var(--soft)}.ppl svg{display:block;width:62px;height:62px;margin:0 auto 4px}.ppl span{display:block;font-weight:400;font-size:14px;color:var(--mut)}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.slots button{border-radius:14px;padding:10px 4px;border:2px solid var(--gr);background:var(--grbg);font-weight:800;font-size:18px;line-height:1.2}
+.slots small{display:block;font-size:14px;font-weight:600;color:var(--gr)}
+.slots .busy{border-color:transparent;background:var(--redbg);cursor:not-allowed}.slots .busy small{color:var(--red)}
+.slots .mine{background:var(--teal);border-color:var(--teal);color:#fff}.slots .mine small{color:#fff}
+.note{font-size:14px;color:var(--mut);margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+</style>
+<main class="in" id="app"></main>
+<style>
+footer{background:var(--or);color:#221100;padding:24px 0 30px}footer h2{font-size:25px;margin:0 0 6px}
+footer a{display:inline-flex;align-items:center;min-height:46px;background:#221100;color:#fff;border-radius:12px;padding:0 18px;font-weight:700;text-decoration:none}#share{background:#fff;color:#221100;border:0;border-radius:12px;padding:0 18px;font-weight:700;min-height:46px}
+dialog{border:0;border-radius:20px;background:var(--bg);color:var(--ink);width:min(440px,calc(100vw - 32px));padding:20px}dialog::backdrop{background:#0009}
+dialog form{display:grid;gap:12px}label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.msg{background:var(--grbg);border-radius:4px 16px 16px 16px;padding:14px;white-space:pre-line}
+</style>
+<footer><div class="in"><h2 data-t="ctaH"></h2><p data-t="ctaP"></p><div class="act"><a href="https://www.instagram.com/kada.digital/">Message @kada.digital</a><button id="share" data-t="share"></button></div></div></footer>
+<dialog id="dlg" aria-live="polite"></dialog>
+<script>
+{
+const T={
+big:['കട ഇനി ഫോണിൽ നടത്താം','Run your shop from your phone'],sub:['നിങ്ങളുടെ കട തിരഞ്ഞെടുത്ത് തൊട്ടുനോക്കൂ.','Pick your shop below and try it.'],share:['സുഹൃത്തിന് അയക്കൂ','Share with a shop owner'],linkc:['ലിങ്ക് കോപ്പി ആയി','Link copied'],forx:['ഡെമോ:','Demo for'],workshop:['വർക്ക്ഷോപ്പ്','Workshop'],salon:['സലൂൺ','Salon'],grocery:['ഗ്രോസറി','Grocery'],
+ctaH:['നിങ്ങളുടെ കടയ്ക്ക് ഇതുപോലെ വേണോ?','Want this for your shop?'],ctaP:['കടയുടെ പേരും സ്ഥലവും ഇൻസ്റ്റഗ്രാമിൽ മെസേജ് ചെയ്യൂ.','Message us your shop name and place on Instagram.'],
+sample:['ഇതൊരു ഡെമോ ആണ്. പേരുകളും തുകകളും സാങ്കൽപ്പികം.','This is a demo. Names and amounts are made up.'],reset:['ആദ്യം മുതൽ','Reset demo'],
+inshop:['പണിയിൽ','In the shop'],ready:['റെഡി','Ready'],due:['കിട്ടാനുള്ളത്','To collect'],find:['തിരയൂ','Search jobs'],newjob:['+ പുതിയ ജോലി','+ New job'],
+s0:['കാത്തിരിക്കുന്നു','Waiting'],s1:['പണി നടക്കുന്നു','Working'],s2:['റെഡി','Ready'],s3:['കൊടുത്തു','Delivered'],
+a0:['പണി തുടങ്ങി','Start work'],a1:['പണി കഴിഞ്ഞു','Mark ready'],a2:['പണം കിട്ടി, കൊടുത്തു','Paid and delivered'],msg:['മെസേജ്','Message'],next:['അടുത്ത സർവീസ്','Next service'],
+name:['കസ്റ്റമറുടെ പേര്','Customer name'],bike:['ബൈക്ക്','Bike'],num:['വണ്ടി നമ്പർ (അവസാന 4 അക്കം)','Vehicle number (last 4 digits)'],work:['എന്ത് പണി?','What work?'],amount:['തുക (₹)','Amount (₹)'],save:['സേവ് ചെയ്യൂ','Save'],cancel:['വേണ്ട','Cancel'],none:['ഒന്നും കിട്ടിയില്ല','Nothing found'],
+cust:['കസ്റ്റമർ കാണുന്നത്','Customer view'],barb:['ബാർബർ കാണുന്നത്','Barber view'],pick:['ബാർബറെ തിരഞ്ഞെടുക്കൂ','Choose your barber'],time:['ഇന്നത്തെ സമയം','Times today'],free:['ഒഴിവ്','Free'],busy:['തിരക്ക്','Busy'],mine:['ബുക്ക് ചെയ്തു','Booked'],nfree:['ഒഴിവ്','free'],
+yourname:['നിങ്ങളുടെ പേര്','Your name'],book:['ബുക്ക് ചെയ്യൂ','Book'],today:['ഇന്നത്തെ ബുക്കിംഗ്','Bookings today'],empty:['ഒഴിഞ്ഞ സമയം','Empty slots'],online:['ആപ്പ് വഴി','Via app'],unbook:['ഒഴിവാക്കൂ','Cancel booking'],
+credit:['കടം','Credit book'],stock:['സ്റ്റോക്ക്','Stock'],total:['ആകെ കിട്ടാനുള്ളത്','Total to collect'],give:['+ കടം','+ Credit'],got:['പണം കിട്ടി','Got paid'],clear:['കടമില്ല','All paid'],left:['ബാക്കി','left'],sell:['1 വിറ്റു','Sell 1'],add:['+10 വന്നു','+10 in'],low:['തീരാറായി','Running low'],ok:['ആവശ്യത്തിന് ഉണ്ട്','Enough stock'],items:['സാധനങ്ങൾ','Items'],people:['കസ്റ്റമേഴ്സ്','Customers'],
+copy:['കോപ്പി ചെയ്യൂ','Copy'],copied:['കോപ്പി ആയി','Copied'],nocopy:['മെസേജ് അമർത്തിപ്പിടിച്ച് കോപ്പി ചെയ്യൂ','Press and hold the message to copy'],close:['അടയ്ക്കൂ','Close'],mtitle:['കസ്റ്റമർക്കുള്ള മെസേജ്','Message for the customer'],mnote:['ആപ്പ് മെസേജ് തയ്യാറാക്കും, നിങ്ങൾ WhatsApp-ൽ അയച്ചാൽ മതി.','The app writes it, you send it on WhatsApp.']};
+const $=q=>document.querySelector(q),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),rs=n=>'₹'+Number(n).toLocaleString('en-IN');
+const seed=()=>({lang:1,tab:'workshop',sal:'cust',gro:'credit',b:1,q:'',
+jobs:[[1,'Anil','Bullet 350','4821',['ക്ലച്ച് പ്ലേറ്റ്','Clutch plate'],1850,1],[2,'Rashid','Activa','7730',['ജനറൽ സർവീസ്','General service'],950,2],[3,'Sreeja','Access 125','1194',['ബ്രേക്ക് പാഡ്','Brake pads'],620,0],[4,'Manoj','Pulsar 150','5506',['ഓയിൽ, ചെയിൻ','Oil and chain'],780,1]].map(([id,n,k,r,w,a,s])=>({id,n,k,r,w,a,s})),
+bk:{'0-0':'Suresh','0-1':'Faisal','0-4':'Jith','0-6':'Vinod','1-0':'Biju','1-1':'Nikhil','1-3':'Ashraf','1-6':'Kiran','1-8':'Deepu','2-2':'Arjun','2-5':'Sanal'},my:null,
+cr:[['Lakshmi',1240],['Moideen',560],['Prakash',2310],['Shiny',0]].map(([n,a],i)=>({id:i+1,n,a})),
+st:[['അരി (kg)','Rice (kg)',42,10],['പാൽ','Milk',6,5],['പഞ്ചസാര (kg)','Sugar (kg)',18,8],['വെളിച്ചെണ്ണ','Coconut oil',3,5],['മുട്ട','Eggs',60,24]].map(([m,x,c,l],i)=>({id:i+1,nm:[m,x],c,l}))});
+const K='kada-demo-2',BAR=['Rahul','Arun','Vishnu'],TM=['10:00','10:30','11:00','11:30','12:00','12:30','4:00','4:30','5:00'],SK=['#e0a87a','#c78c5c','#b37a52'];
+let S=seed();
+const t=k=>T[k][S.lang],w=x=>Array.isArray(x)?x[S.lang]:x;
+const nxt=()=>{const d=new Date();d.setMonth(d.getMonth()+3);return d.toLocaleDateString(S.lang?'en-IN':'ml-IN',{day:'numeric',month:'short',year:'numeric'})};
+const stats=a=>`<div class="stats">${a.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
+const seg=(k,a)=>`<div class="seg">${a.map(v=>`<button data-a="seg" data-k="${k}" data-v="${v}" aria-pressed="${S[k]==v}">${t(v)}</button>`).join('')}</div>`;
+const jobs=()=>{const q=S.q.toLowerCase(),r=S.jobs.filter(j=>(j.n+j.k+j.r).toLowerCase().includes(q));return r.map(j=>`<div class="row"><div class="hd"><div><h3>${e(j.n)}</h3><p>${e(j.k)} · ${e(j.r)}<br>${e(w(j.w))}</p></div><span class="tag ${['','o','g','g'][j.s]}">${t('s'+j.s)}</span></div>
+<div class="steps">${[0,1,2,3].map(i=>`<i class="${i<=j.s?'on':''}"></i>`).join('')}</div><div class="act"><span class="amt" style="margin-right:auto">${rs(j.a)}</span>${j.s==2?`<button class="alt" data-a="jmsg" data-i="${j.id}">${t('msg')}</button>`:''}${j.s<3?`<button class="go" data-a="step" data-i="${j.id}">${t('a'+j.s)}</button>`:`<span>${t('next')}: <b>${nxt()}</b></span>`}</div></div>`).join('')||`<p>${t('none')}</p>`};
+const V={
+workshop:()=>stats([[S.jobs.filter(j=>j.s<2).length,t('inshop')],[S.jobs.filter(j=>j.s==2).length,t('ready')],[rs(S.jobs.filter(j=>j.s<3).reduce((a,j)=>a+j.a,0)),t('due')]])+`<div class="bar"><input id="q" value="${e(S.q)}" placeholder="${t('find')}" aria-label="${t('find')}"><button class="go" data-a="newjob">${t('newjob')}</button></div><div class="list" id="jobs">${jobs()}</div>`,
+salon:()=>seg('sal',['cust','barb'])+(S.sal=='cust'?`<h2>${t('pick')}</h2><div class="ppl">${BAR.map((b,i)=>`<button data-a="barber" data-i="${i}" aria-pressed="${S.b==i}"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="33" r="21" fill="${SK[i]}"/><path d="M8 31a22 22 0 0 1 44 0z" fill="#241a18"/><circle cx="22" cy="37" r="2.6"/><circle cx="38" cy="37" r="2.6"/><path d="M23 44q7 6 14 0" fill="none" stroke="#14231f" stroke-width="2.4" stroke-linecap="round"/></svg>${b}<span>${TM.filter((_,k)=>!S.bk[i+'-'+k]).length} ${t('nfree')}</span></button>`).join('')}</div><h2>${BAR[S.b]}: ${t('time')}</h2><div class="slots">${TM.map((m,k)=>{const id=S.b+'-'+k,me=S.my==id,b=S.bk[id]&&!me;return`<button class="${me?'mine':b?'busy':''}" data-a="slot" data-i="${id}" ${b?'disabled':''}>${m}<small>${t(me?'mine':b?'busy':'free')}</small></button>`}).join('')}</div>`
+:stats([[Object.keys(S.bk).length,t('today')],[27-Object.keys(S.bk).length,t('empty')],[S.my?1:0,t('online')]])+BAR.map((b,i)=>`<h2 style="margin-top:20px">${b}</h2><div class="list">${TM.map((m,k)=>[m,i+'-'+k]).filter(x=>S.bk[x[1]]).map(([m,id])=>`<div class="row hd"><h3>${m} · ${e(S.bk[id])}</h3>${S.my==id?`<span class="tag g">${t('online')}</span>`:''}</div>`).join('')}</div>`).join('')),
+grocery:()=>seg('gro',['credit','stock'])+(S.gro=='credit'?stats([[rs(S.cr.reduce((a,c)=>a+c.a,0)),t('total')],[S.cr.filter(c=>c.a).length,t('people')],[S.cr.filter(c=>!c.a).length,t('clear')]])+`<div class="list">${S.cr.map(c=>`<div class="row"><div class="hd"><h3>${e(c.n)}</h3>${c.a?`<span class="amt">${rs(c.a)}</span>`:`<span class="tag g">${t('clear')}</span>`}</div><div class="act"><button class="alt" data-a="give" data-i="${c.id}">${t('give')}</button>${c.a?`<button class="alt" data-a="got" data-i="${c.id}">${t('got')}</button><button class="go" data-a="cmsg" data-i="${c.id}">${t('msg')}</button>`:''}</div></div>`).join('')}</div>`
+:stats([[S.st.length,t('items')],[S.st.filter(x=>x.c<=x.l).length,t('low')],[S.st.filter(x=>x.c>x.l).length,t('ok')]])+`<div class="list">${S.st.map(x=>`<div class="row ${x.c<=x.l?'low':''}"><div class="hd"><div><h3>${w(x.nm)}</h3>${x.c<=x.l?`<span class="tag r">${t('low')}</span>`:''}</div><span class="amt">${x.c} ${t('left')}</span></div><div class="act"><button class="alt" data-a="sell" data-i="${x.id}" ${x.c?'':'disabled'}>${t('sell')}</button><button class="alt" data-a="stockin" data-i="${x.id}">${t('add')}</button></div></div>`).join('')}</div>`)};
+function draw(){document.documentElement.lang=S.lang?'en':'ml';$('#lang').textContent=S.lang?'മലയാളം':'English';document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));
+$('#shop').textContent=shopName?t('forx')+' '+shopName:'';$('#nav').innerHTML=['workshop','salon','grocery'].map(k=>`<button data-a="tab" data-v="${k}" aria-pressed="${S.tab==k}">${t(k)}</button>`).join('');
+$('#app').innerHTML=V[S.tab]()+`<div class="note"><span>${t('sample')}</span><button class="alt" data-a="reset">${t('reset')}</button></div>`;try{localStorage.setItem(K,JSON.stringify(S))}catch{}}
+const D=$('#dlg'),open=h=>{D.innerHTML=h;D.showModal()};
+const fld=(id,l,x='')=>`<label for="${id}">${t(l)}<input id="${id}" required maxlength="40" ${x}></label>`,btn=s=>`<div class="act"><button class="go">${t(s)}</button><button type="button" class="alt" data-a="close">${t('cancel')}</button></div>`;
+const showMsg=m=>open(`<h2>${t('mtitle')}</h2><p class="msg">${e(m)}</p><p style="margin-top:10px;color:var(--mut)" id="mn">${t('mnote')}</p><div class="act"><button class="go" data-a="copy">${t('copy')}</button><button class="alt" data-a="close">${t('close')}</button></div>`);
+let done=null;
+const form=(title,body,save,f)=>{done=f;open(`<form><h2>${title}</h2>${body}${btn(save)}</form>`)};
+const val=i=>$('#'+i).value.trim();
+const A={tab:d=>{S.tab=d.v;S.q='';history.replaceState(null,'',location.search+'#'+d.v)},seg:d=>{S[d.k]=d.v},barber:d=>{S.b=+d.i},
+step:d=>{const j=S.jobs.find(j=>j.id==d.i);j.s++;if(j.s==2){draw();A.jmsg(d)}},
+jmsg:d=>{const j=S.jobs.find(j=>j.id==d.i);showMsg(S.lang?`Hello ${j.n}, your ${j.k} (${j.r}) is ready.\nWork: ${w(j.w)}\nTotal: ${rs(j.a)}\nYou can collect it today.`:`നമസ്കാരം ${j.n}, നിങ്ങളുടെ ${j.k} (${j.r}) റെഡിയാണ്.\nപണി: ${w(j.w)}\nആകെ: ${rs(j.a)}\nഇന്ന് വന്ന് എടുക്കാം.`)},
+newjob:()=>form(t('newjob'),fld('jn','name')+fld('jb','bike')+fld('jr','num','inputmode="numeric" pattern="[0-9]{4}"')+fld('jw','work')+fld('ja','amount','type="number" min="0" max="999999"'),'save',()=>S.jobs.unshift({id:Date.now(),n:val('jn'),k:val('jb'),r:val('jr'),w:val('jw'),a:+val('ja'),s:0})),
+slot:d=>{const m=TM[d.i.split('-')[1]];if(S.my==d.i){delete S.bk[d.i];S.my=null;return}
+form(`${BAR[S.b]} · ${m}`,fld('sn','yourname'),'book',()=>{if(S.my)delete S.bk[S.my];S.bk[d.i]=val('sn');S.my=d.i})},
+give:d=>{const c=S.cr.find(c=>c.id==d.i);form(e(c.n)+' '+t('give'),fld('ca','amount','type="number" min="1" max="99999"'),'save',()=>{c.a+=+val('ca')})},
+got:d=>{const c=S.cr.find(c=>c.id==d.i);form(e(c.n)+' · '+t('got'),fld('cp','amount',`type="number" min="1" max="${c.a}" value="${c.a}"`),'save',()=>{c.a-=+val('cp')})},
+cmsg:d=>{const c=S.cr.find(c=>c.id==d.i);showMsg(S.lang?`Hello ${c.n}, your balance at our shop is ${rs(c.a)}. Please pay when you next visit. Thank you.`:`നമസ്കാരം ${c.n}, കടയിലെ നിങ്ങളുടെ ബാക്കി ${rs(c.a)} ആണ്. അടുത്ത തവണ വരുമ്പോൾ തരുമല്ലോ. നന്ദി.`)},
+sell:d=>{S.st.find(x=>x.id==d.i).c--},stockin:d=>{S.st.find(x=>x.id==d.i).c+=10},
+reset:()=>{const l=S.lang,b=S.tab;S=seed();S.lang=l;S.tab=b},close:()=>D.close(),
+copy:async()=>{try{await navigator.clipboard.writeText(D.querySelector('.msg').textContent);$('#mn').textContent=t('copied')}catch{$('#mn').textContent=t('nocopy')}}};
+document.addEventListener('click',v=>{const b=v.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;A[a](b.dataset);if(a!='copy'&&a!='close'&&!D.open)draw()});
+const shopName=(new URLSearchParams(location.search).get('shop')||'').slice(0,40);
+$('#share').onclick=async()=>{const url=location.origin+location.pathname+'#'+S.tab;try{if(navigator.share)await navigator.share({title:t('big'),url});else{await navigator.clipboard.writeText(url);$('#share').textContent=t('linkc')}}catch{}};
+$('#lang').onclick=()=>{S.lang=1-S.lang;draw()};
+D.addEventListener('submit',v=>{v.preventDefault();done&&done();done=null;D.close();draw()});
+document.addEventListener('input',v=>{if(v.target.id=='q'){S.q=v.target.value;$('#jobs').innerHTML=jobs()}});
+const route=()=>{const h=location.hash.slice(1);if(V[h])S.tab=h};
+addEventListener('hashchange',()=>{route();draw()});
+const start=d=>{try{const o=d?.jobs?d:JSON.parse(localStorage.getItem(K));if(o?.jobs)S={...seed(),...o}}catch{}route();draw()};
+start({});
+}
+</script></body></html>
